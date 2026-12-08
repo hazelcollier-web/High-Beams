@@ -91,7 +91,7 @@ export default function Home() {
   return (
     <main className="shell">
       <div className="top">
-        <span>NOTE TO SELF</span>
+        <span>HIGH BEAMS</span>
         <span className="theme">
           <button className={theme === 'midnight' ? 'on' : ''} onClick={() => setTheme('midnight')}>MIDNIGHT</button>
           <button className={theme === 'ink' ? 'on' : ''} onClick={() => setTheme('ink')}>INK</button>

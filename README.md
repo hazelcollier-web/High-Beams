@@ -1,6 +1,6 @@
-# Note to Self
+# High Beams
 
-Upload a video or voice memo of you singing. Note to Self finds the exact spots to work on (time, note and word) and gives exercises fitted to that note and word, chosen only from a sourced exercise library.
+Upload a video or voice memo of you singing. High Beams finds the exact spots to work on (time, note and word) and gives exercises fitted to that note and word, chosen only from a sourced exercise library.
 
 ## How it works
 1. **Measure (in your browser):** pitch, how steady held notes are, loudness, air noise (how clear the tone is) and spectral balance, frame by frame. From these it finds notes, the likely key, your range, sharp/flat notes, wrong notes, unsteady holds, strain signs on high notes, cracks and phrase endings that run out of breath. Your recording never leaves your browser for this part.

@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 
 // Sign-in: one password (APP_PASSWORD in Vercel). Keeps strangers from running up your AI keys.
 async function token(pw) {
-  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`note-to-self:${pw}`));
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`high-beams:${pw}`));
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 

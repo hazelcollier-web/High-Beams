@@ -11,7 +11,7 @@ export default function Login() {
   }
   return (
     <main className="shell login">
-      <p className="eyebrow">NOTE TO SELF</p>
+      <p className="eyebrow">HIGH BEAMS</p>
       <form onSubmit={go}>
         <input type="password" value={pw} onChange={(e) => setPw(e.target.value)} placeholder="password" autoFocus />
         <button type="submit">enter</button>
