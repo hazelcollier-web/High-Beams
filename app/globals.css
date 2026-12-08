@@ -1,0 +1,71 @@
+:root, [data-theme="midnight"] {
+  --bg: #0B0B12; --panel: #12121C; --line: #22213A; --faint: #24233A;
+  --text: #ECEAF5; --soft: #9E9CB3; --mute: #66657A;
+  --accent: #9C8CFF; --pitch: #7C8CFF; --gold: #D9B48A;
+}
+[data-theme="ink"] {
+  --bg: #0A0A0A; --panel: #121110; --line: #2A2825; --faint: #2C2A27;
+  --text: #EEE9E1; --soft: #A39E95; --mute: #6E6A64;
+  --accent: #EEE9E1; --pitch: #EEE9E1; --gold: #D9B48A;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 300; -webkit-font-smoothing: antialiased; transition: background .3s, color .3s; }
+a { color: inherit; }
+.shell { max-width: 760px; margin: 0 auto; padding: 40px 28px 100px; }
+.top { display: flex; justify-content: space-between; align-items: center; font-size: 11px; letter-spacing: .18em; color: var(--mute); }
+.theme { display: flex; gap: 4px; }
+.theme button { background: none; border: 0.5px solid var(--line); color: var(--mute); font: inherit; letter-spacing: .14em; padding: 5px 9px; border-radius: 999px; cursor: pointer; }
+.theme button.on { color: var(--text); border-color: var(--soft); }
+.eyebrow { font-size: 11px; letter-spacing: .18em; color: var(--mute); margin: 0; }
+.hero { font-weight: 200; font-size: clamp(40px, 7vw, 64px); line-height: 1.02; margin: 56px 0 8px; letter-spacing: -.015em; }
+.hero em { font-style: normal; color: var(--accent); }
+.sub { font-size: 14px; color: var(--soft); margin: 0 0 36px; }
+.rule { height: .5px; background: var(--line); margin: 28px 0; border: 0; }
+.drop { border: .5px dashed var(--line); border-radius: 14px; padding: 44px 24px; text-align: center; cursor: pointer; transition: border-color .2s; }
+.drop:hover, .drop.over { border-color: var(--soft); }
+.drop p { margin: 6px 0; }
+.field { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.field input[type=text] { flex: 1; min-width: 200px; background: transparent; border: 0; border-bottom: .5px solid var(--line); color: var(--text); font: inherit; font-size: 15px; padding: 8px 2px; outline: none; }
+.field input::placeholder { color: var(--mute); }
+.btn { background: var(--text); color: var(--bg); border: 0; border-radius: 999px; padding: 10px 18px; font: inherit; font-weight: 400; font-size: 13px; letter-spacing: .04em; cursor: pointer; }
+.btn.ghost { background: transparent; color: var(--soft); border: .5px solid var(--line); }
+.btn:disabled { opacity: .4; cursor: default; }
+.steps { list-style: none; padding: 0; margin: 28px 0; font-size: 14px; color: var(--soft); }
+.steps li { padding: 6px 0; } .steps li.done { color: var(--mute); } .steps li.now { color: var(--text); }
+.steps li::before { content: '○  '; color: var(--mute); } .steps li.done::before { content: '●  '; color: var(--mute); } .steps li.now::before { content: '◌  '; color: var(--accent); }
+.player { width: 100%; border-radius: 10px; background: #000; margin: 6px 0 4px; max-height: 360px; }
+.chart { width: 100%; height: 120px; display: block; margin: 10px 0 2px; cursor: crosshair; }
+.chart-meta { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: .12em; color: var(--mute); }
+.focus { display: grid; grid-template-columns: 78px 1fr; gap: 18px; padding: 26px 0; border-top: .5px solid var(--line); }
+.focus:first-of-type { border-top: 0; }
+.big { font-weight: 200; font-size: 40px; line-height: 1; color: var(--gold); }
+.f-title { font-size: 17px; font-weight: 400; margin: 0; }
+.f-times { margin: 4px 0 12px; font-size: 11px; letter-spacing: .12em; color: var(--mute); }
+.f-times button { background: none; border: 0; color: var(--mute); font: inherit; letter-spacing: inherit; padding: 0 8px 0 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); }
+.f-times button:hover { color: var(--text); }
+.f-body { font-size: 14.5px; line-height: 1.65; color: var(--soft); margin: 0 0 6px; }
+.ex { background: var(--panel); border: .5px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-top: 12px; }
+.ex-head { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.ex-name { font-size: 14.5px; font-weight: 400; color: var(--text); }
+.tag { font-size: 10px; letter-spacing: .14em; color: var(--mute); border: .5px solid var(--line); border-radius: 999px; padding: 3px 8px; white-space: nowrap; }
+.tag.research { color: var(--accent); border-color: var(--accent); }
+.ex ol { margin: 10px 0 6px 18px; padding: 0; font-size: 14px; line-height: 1.6; color: var(--text); }
+.ex details { font-size: 12.5px; color: var(--mute); margin-top: 6px; }
+.ex details summary { cursor: pointer; }
+.ex details p { color: var(--soft); line-height: 1.6; }
+.ex details a { color: var(--soft); text-decoration-color: var(--line); text-underline-offset: 3px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px; }
+.stat .k { font-size: 11px; letter-spacing: .14em; color: var(--mute); margin: 0 0 6px; }
+.stat .v { font-size: 22px; font-weight: 200; margin: 0; }
+.list { font-size: 14.5px; line-height: 1.7; color: var(--soft); padding-left: 18px; }
+.err { color: #F2A99B; font-size: 13px; }
+.note { font-size: 12.5px; color: var(--mute); line-height: 1.6; }
+.hist { width: 100%; border-collapse: collapse; font-size: 13px; color: var(--soft); }
+.hist td { padding: 8px 0; border-top: .5px solid var(--line); }
+.hist td:last-child { text-align: right; color: var(--mute); }
+.login form { display: flex; gap: 10px; margin-top: 40px; }
+.login input { flex: 1; background: transparent; border: 0; border-bottom: .5px solid var(--line); color: var(--text); font: inherit; font-size: 18px; padding: 8px 2px; outline: none; }
+.login button { background: var(--text); color: var(--bg); border: 0; border-radius: 999px; padding: 8px 18px; font: inherit; cursor: pointer; }
+@media (max-width: 560px) { .shell { padding: 28px 18px 80px; } .focus { grid-template-columns: 1fr; gap: 6px; } }
+.rule + .focus { border-top: 0; }
+audio, video { color-scheme: dark; }
